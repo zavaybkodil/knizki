@@ -1,0 +1,27 @@
+baseURL = "http://example.org/"
+languageCode = "ru-ru"
+title = "Мои рассказы"
+theme = "PaperMod"
+
+[params]
+  defaultTheme = "auto"        # авто: светлая/тёмная по системе
+  ShowReadingTime = true
+  ShowShareButtons = false
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowToc = true               # оглавление в рассказе
+
+[params.homeInfoParams]
+  Title = "Мои рассказы"
+  Content = "Тут я выкладываю свои истории."
+
+[[menu.main]]
+  name = "Рассказы"
+  url = "/posts/"
+  weight = 10
+
+[[menu.main]]
+  name = "О сайте"
+  url = "/about/"
+  weight = 20
