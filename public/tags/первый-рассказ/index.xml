@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Первый Рассказ on Мои истории</title>
+    <link>http://localhost:1313/knizki/tags/%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%B9-%D1%80%D0%B0%D1%81%D1%81%D0%BA%D0%B0%D0%B7/</link>
+    <description>Recent content in Первый Рассказ on Мои истории</description>
+    <generator>Hugo</generator>
+    <language>ru-ru</language>
+    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/knizki/tags/%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%B9-%D1%80%D0%B0%D1%81%D1%81%D0%BA%D0%B0%D0%B7/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Цикличная жизнь</title>
+      <link>http://localhost:1313/knizki/posts/ciklichnaya/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/knizki/posts/ciklichnaya/</guid>
+      <description>&lt;p&gt;Раз-два-три. Вы что-нибудь помните? Голос доктора доносился совсем глухо, будто из-под воды, её лицо было совсем близко, глаза ослеплял яркий свет ламп&amp;hellip; Хочется спать. Я закрывал глаза.&lt;/p&gt;
+&lt;p&gt;Раз-два-три, проверка! Меня слышно? Доброе утро, народ! Настал новый учебный год! Давайте же постараемся в этом году ещё лучше! И тогда возможно нашу школу признают лучшей в штате! Динамики работают исправно, извещение слышно на всю школу. Наконец закончив речь, я нажимаю на красную кнопку и заканчиваю вещание. Ободряюще говорить в микрофон каждый день было утомительно в прошлом году. Этот год выпускной и я сомневаюсь что он будет легче, но я надеюсь.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

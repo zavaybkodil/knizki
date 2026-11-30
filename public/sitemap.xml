@@ -2,21 +2,24 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://example.org/posts/</loc>
+    <loc>http://localhost:1313/knizki/posts/</loc>
     <lastmod>2026-11-30T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://example.org/tags/</loc>
+    <loc>http://localhost:1313/knizki/tags/</loc>
     <lastmod>2026-11-30T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://example.org/</loc>
+    <loc>http://localhost:1313/knizki/tags/%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D0%B8/</loc>
     <lastmod>2026-11-30T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://example.org/tags/%D0%BF%D1%80%D0%BE%D0%B1%D0%B0-%D0%BF%D0%B5%D1%80%D0%B0/</loc>
+    <loc>http://localhost:1313/knizki/</loc>
     <lastmod>2026-11-30T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://example.org/posts/ciklichnaya/</loc>
+    <loc>http://localhost:1313/knizki/posts/ciklichnaya/</loc>
     <lastmod>2026-11-30T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://example.org/categories/</loc>
+    <loc>http://localhost:1313/knizki/posts/test/</loc>
+    <lastmod>2026-11-30T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/knizki/categories/</loc>
   </url>
 </urlset>
