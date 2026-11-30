@@ -1,27 +1,47 @@
-baseURL = "http://example.org/"
+baseURL = "https://zavaybokdil.github.io/knizki/"
 languageCode = "ru-ru"
-title = "Мои рассказы"
+title = "Мои истории"
 theme = "PaperMod"
 
-[params]
-  defaultTheme = "auto"        # авто: светлая/тёмная по системе
-  ShowReadingTime = true
-  ShowShareButtons = false
-  ShowPostNavLinks = true
-  ShowBreadCrumbs = true
-  ShowCodeCopyButtons = true
-  ShowToc = true               # оглавление в рассказе
+enableRobotsTXT = true
 
-[params.homeInfoParams]
-  Title = "Мои рассказы"
-  Content = "Тут я выкладываю свои истории."
+[params]
+  defaultTheme = "auto"         # Светлая/темная автоматически
+  ShowReadingTime = false       # Убираем время чтения (для книг не нужно)
+  ShowShareButtons = false      # Убираем кнопки "поделиться"
+  ShowPostNavLinks = true       # Кнопки "предыдущий/следующий рассказ"
+  ShowBreadCrumbs = false       # Убираем лишние надписи сверху
+  ShowCodeCopyButtons = false
+  ShowWordCount = false         # Убираем счетчик слов
+  ShowRssButtonInSectionTermList = false
+  UseHugoToc = false            # Убираем оглавление
+  disableSpecial1stPost = true
+  disableScrollToTop = false
+  comments = false
+  hidemeta = false
+  hideSummary = false
+
+  # Настройки внешнего вида
+  profileMode = { enabled = false }
+  homeInfoParams = { Title = "Рассказы", Content = "Добро пожаловать в мой мир историй. Устраивайтесь поудобнее." }
+  
+  # Делаем карточки рассказов на главной
+  [params.fuseOpts]
+    isCaseSensitive = false
+    threshold = 0.3
+
+  # --- НАСТРОЙКИ ШРИФТОВ ---
+  # Используем красивые шрифты с засечками (как в книгах) для текста рассказов
+  [params.assets]
+    disableHLJS = true
+    disableFingerprinting = true
 
 [[menu.main]]
-  name = "Рассказы"
+  name = "Все рассказы"
   url = "/posts/"
   weight = 10
 
 [[menu.main]]
-  name = "О сайте"
+  name = "Обо мне"
   url = "/about/"
   weight = 20

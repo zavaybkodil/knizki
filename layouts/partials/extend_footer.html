@@ -1,0 +1,54 @@
+<div id="font-controls" style="position:fixed; bottom:20px; right:20px; z-index:999; display:flex; gap:8px; background:var(--entry); padding:8px; border-radius:8px; box-shadow:0 2px 10px rgba(0,0,0,0.1);">
+  <button onclick="changeFont(-1)" style="padding:4px 8px; cursor:pointer; background:transparent; border:1px solid var(--primary); color:var(--primary); border-radius:4px;">A−</button>
+  <button onclick="changeFont(0)" style="padding:4px 8px; cursor:pointer; background:transparent; border:1px solid var(--primary); color:var(--primary); border-radius:4px;">A</button>
+  <button onclick="changeFont(1)" style="padding:4px 8px; cursor:pointer; background:transparent; border:1px solid var(--primary); color:var(--primary); border-radius:4px;">A+</button>
+</div>
+
+<script>
+  let currentSize = parseInt(localStorage.getItem('story_font_size')) || 18;
+  
+  function changeFont(direction) {
+    if (direction === 0) {
+      currentSize = 18; // Сброс на стандартный
+    } else {
+      currentSize = currentSize + (direction * 2);
+      if (currentSize < 14) currentSize = 14;
+      if (currentSize > 32) currentSize = 32;
+    }
+    applyFont();
+  }
+
+  function applyFont() {
+    document.documentElement.style.setProperty('--story-font-size', currentSize + 'px');
+    localStorage.setItem('story_font_size', currentSize);
+  }
+
+  applyFont();
+</script>
+
+<style>
+  .post-content, .md-content { font-size: var(--story-font-size, 18px) !important; }
+</style>
+
+<audio id="bg-music" loop>
+  <source src="/music.mp3" type="audio/mpeg">
+</audio>
+
+<div id="music-controls" style="position:fixed; bottom:70px; right:20px; z-index:999; background:var(--entry); padding:8px; border-radius:8px; box-shadow:0 2px 10px rgba(0,0,0,0.1);">
+  <button onclick="toggleMusic()" id="music-btn" style="padding:4px 8px; cursor:pointer; background:transparent; border:1px solid var(--primary); color:var(--primary); border-radius:4px; font-size:16px;">🎵 Играть</button>
+</div>
+
+<script>
+  const audio = document.getElementById('bg-music');
+  const btn = document.getElementById('music-btn');
+  
+  function toggleMusic() {
+    if (audio.paused) {
+      audio.play();
+      btn.innerHTML = '⏸️ Пауза';
+    } else {
+      audio.pause();
+      btn.innerHTML = '🎵 Играть';
+    }
+  }
+</script>
